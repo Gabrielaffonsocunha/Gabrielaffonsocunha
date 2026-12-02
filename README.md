@@ -2,7 +2,7 @@
 
 **Estudante de Análise e Desenvolvimento de Sistemas | Infraestrutura de TI | Desenvolvimento e IA aplicada**
 
-Trabalho com suporte e infraestrutura de TI e estudo desenvolvimento de software e inteligência artificial aplicada. Minha experiência em operações ajuda a transformar problemas técnicos do dia a dia em projetos práticos.
+Minha experiência em operações ajuda a transformar problemas técnicos do dia a dia em projetos práticos.
 
 ## Projetos em destaque
 
